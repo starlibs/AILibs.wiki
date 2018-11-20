@@ -11,12 +11,12 @@ JAICore is a modular library consisting of multiple projects which can be refere
 
 * jaicore-basic
 * jaicore-concurrent
-* jaicore-experiments provides a basic framework for running experiments on a distributed system with multiple nodes (aka. cluster). Via a properties file a cross-product grid for these experiments can be defined. Based on an SQL database, an experiment table is automatically generated, and an invocation frame is provided providing the variable values for a single experiment which in turn can then be executed. Due to key indices in the experiment table, the different jobs are automatically and uniquely scheduled across the nodes.
+* **jaicore-experiments** provides a basic framework for running experiments on a distributed system with multiple nodes (aka. cluster). Via a properties file a cross-product grid for these experiments can be defined. Based on an SQL database, an experiment table is automatically generated, and an invocation frame is provided providing the variable values for a single experiment which in turn can then be executed. Due to key indices in the experiment table, the different jobs are automatically and uniquely scheduled across the nodes.
 * jaicore-graph
 * jaicore-graphvisualizer
 * jaicore-logic
 * jaicore-math
-* jaicore-ml is a broad spectrum project providing utilities as well as an entire library for machine learning applications. This includes datastructures, measures, evaluators, and algorithms for various learning problems.
+* **jaicore-ml** is a broad spectrum project providing utilities as well as an entire library for machine learning applications. This includes datastructures, measures, evaluators, and algorithms for various learning problems.
 * jaicore-planning
 * jaicore-processes
 * jaicore-search
